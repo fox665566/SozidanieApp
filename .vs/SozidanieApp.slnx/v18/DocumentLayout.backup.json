@@ -1,0 +1,107 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u041A\u0438\u0440\u0438\u043B\u043B\\Downloads\\SozidanieApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{981EDF82-2789-480F-985A-D7E3527B475C}|SozidanieApp\\SozidanieApp.csproj|C:\\Users\\\u041A\u0438\u0440\u0438\u043B\u043B\\Downloads\\SozidanieApp\\sozidanieapp\\services\\validationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{981EDF82-2789-480F-985A-D7E3527B475C}|SozidanieApp\\SozidanieApp.csproj|solutionrelative:sozidanieapp\\services\\validationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{981EDF82-2789-480F-985A-D7E3527B475C}|SozidanieApp\\SozidanieApp.csproj|c:\\users\\\u043A\u0438\u0440\u0438\u043B\u043B\\downloads\\sozidanieapp\\sozidanieapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{981EDF82-2789-480F-985A-D7E3527B475C}|SozidanieApp\\SozidanieApp.csproj|solutionrelative:sozidanieapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{981EDF82-2789-480F-985A-D7E3527B475C}|SozidanieApp\\SozidanieApp.csproj|c:\\users\\\u043A\u0438\u0440\u0438\u043B\u043B\\downloads\\sozidanieapp\\sozidanieapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{981EDF82-2789-480F-985A-D7E3527B475C}|SozidanieApp\\SozidanieApp.csproj|solutionrelative:sozidanieapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{981EDF82-2789-480F-985A-D7E3527B475C}|SozidanieApp\\SozidanieApp.csproj|c:\\users\\\u043A\u0438\u0440\u0438\u043B\u043B\\downloads\\sozidanieapp\\sozidanieapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{981EDF82-2789-480F-985A-D7E3527B475C}|SozidanieApp\\SozidanieApp.csproj|solutionrelative:sozidanieapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{981EDF82-2789-480F-985A-D7E3527B475C}|SozidanieApp\\SozidanieApp.csproj|C:\\Users\\\u041A\u0438\u0440\u0438\u043B\u043B\\Downloads\\SozidanieApp\\sozidanieapp\\models\\application.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{981EDF82-2789-480F-985A-D7E3527B475C}|SozidanieApp\\SozidanieApp.csproj|solutionrelative:sozidanieapp\\models\\application.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Application.cs",
+              "DocumentMoniker": "C:\\Users\\\u041A\u0438\u0440\u0438\u043B\u043B\\Downloads\\SozidanieApp\\SozidanieApp\\Models\\Application.cs",
+              "RelativeDocumentMoniker": "SozidanieApp\\Models\\Application.cs",
+              "ToolTip": "C:\\Users\\\u041A\u0438\u0440\u0438\u043B\u043B\\Downloads\\SozidanieApp\\SozidanieApp\\Models\\Application.cs",
+              "RelativeToolTip": "SozidanieApp\\Models\\Application.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAwwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T22:55:52.444Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ValidationService.cs",
+              "DocumentMoniker": "C:\\Users\\\u041A\u0438\u0440\u0438\u043B\u043B\\Downloads\\SozidanieApp\\SozidanieApp\\Services\\ValidationService.cs",
+              "RelativeDocumentMoniker": "SozidanieApp\\Services\\ValidationService.cs",
+              "ToolTip": "C:\\Users\\\u041A\u0438\u0440\u0438\u043B\u043B\\Downloads\\SozidanieApp\\SozidanieApp\\Services\\ValidationService.cs",
+              "RelativeToolTip": "SozidanieApp\\Services\\ValidationService.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAQwCMAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T22:57:55.749Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\\u041A\u0438\u0440\u0438\u043B\u043B\\Downloads\\SozidanieApp\\SozidanieApp\\Form1.cs",
+              "RelativeDocumentMoniker": "SozidanieApp\\Form1.cs",
+              "ToolTip": "C:\\Users\\\u041A\u0438\u0440\u0438\u043B\u043B\\Downloads\\SozidanieApp\\SozidanieApp\\Form1.cs",
+              "RelativeToolTip": "SozidanieApp\\Form1.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAowEkAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T23:06:58.472Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\\u041A\u0438\u0440\u0438\u043B\u043B\\Downloads\\SozidanieApp\\SozidanieApp\\Form1.cs",
+              "RelativeDocumentMoniker": "SozidanieApp\\Form1.cs",
+              "ToolTip": "C:\\Users\\\u041A\u0438\u0440\u0438\u043B\u043B\\Downloads\\SozidanieApp\\SozidanieApp\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "SozidanieApp\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T00:09:23.271Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\\u041A\u0438\u0440\u0438\u043B\u043B\\Downloads\\SozidanieApp\\SozidanieApp\\Program.cs",
+              "RelativeDocumentMoniker": "SozidanieApp\\Program.cs",
+              "ToolTip": "C:\\Users\\\u041A\u0438\u0440\u0438\u043B\u043B\\Downloads\\SozidanieApp\\SozidanieApp\\Program.cs",
+              "RelativeToolTip": "SozidanieApp\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T23:32:15.352Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

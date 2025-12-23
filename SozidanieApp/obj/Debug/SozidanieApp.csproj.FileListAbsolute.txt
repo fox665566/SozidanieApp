@@ -1,0 +1,9 @@
+C:\Users\Кирилл\Downloads\SozidanieApp\SozidanieApp\bin\Debug\SozidanieApp.exe.config
+C:\Users\Кирилл\Downloads\SozidanieApp\SozidanieApp\bin\Debug\SozidanieApp.exe
+C:\Users\Кирилл\Downloads\SozidanieApp\SozidanieApp\bin\Debug\SozidanieApp.pdb
+C:\Users\Кирилл\Downloads\SozidanieApp\SozidanieApp\obj\Debug\SozidanieApp.csproj.AssemblyReference.cache
+C:\Users\Кирилл\Downloads\SozidanieApp\SozidanieApp\obj\Debug\SozidanieApp.Properties.Resources.resources
+C:\Users\Кирилл\Downloads\SozidanieApp\SozidanieApp\obj\Debug\SozidanieApp.csproj.GenerateResource.cache
+C:\Users\Кирилл\Downloads\SozidanieApp\SozidanieApp\obj\Debug\SozidanieApp.csproj.CoreCompileInputs.cache
+C:\Users\Кирилл\Downloads\SozidanieApp\SozidanieApp\obj\Debug\SozidanieApp.exe
+C:\Users\Кирилл\Downloads\SozidanieApp\SozidanieApp\obj\Debug\SozidanieApp.pdb
