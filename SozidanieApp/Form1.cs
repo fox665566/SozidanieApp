@@ -1,4 +1,4 @@
-п»їusing SozidanieApp.Models;
+using SozidanieApp.Models;
 using SozidanieApp.Services;
 using SozidanieApp.Services.SozidanieApp.Services.SozidanieApp.Services;
 using System;
@@ -19,25 +19,25 @@ namespace SozidanieApp
 
         private void SetupForm()
         {
-            this.Text = "Р’Р РћРћ В«РЎРѕР·РёРґР°РЅРёРµВ» - РџСЂРёС‘Рј Р·Р°СЏРІРѕРє";
+            this.Text = "ВРОО «Созидание» - Приём заявок";
             this.Size = new Size(500, 400);
             this.StartPosition = FormStartPosition.CenterScreen;
 
-            var lblName = new Label { Text = "Р¤РРћ:", Location = new Point(20, 20), AutoSize = true };
+            var lblName = new Label { Text = "ФИО:", Location = new Point(20, 20), AutoSize = true };
             var txtName = new TextBox { Name = "txtName", Location = new Point(120, 20), Width = 280 };
 
-            var lblPhone = new Label { Text = "РўРµР»РµС„РѕРЅ:", Location = new Point(20, 50), AutoSize = true };
+            var lblPhone = new Label { Text = "Телефон:", Location = new Point(20, 50), AutoSize = true };
             var txtPhone = new TextBox { Name = "txtPhone", Location = new Point(120, 50), Width = 280 };
 
-            var lblEmail = new Label { Text = "Email (РќРµРѕР±СЏР·):", Location = new Point(20, 80), AutoSize = true };
+            var lblEmail = new Label { Text = "Email (Необяз):", Location = new Point(20, 80), AutoSize = true };
             var txtEmail = new TextBox { Name = "txtEmail", Location = new Point(120, 80), Width = 280 };
 
-            var lblTopic = new Label { Text = "РўРµРјР° Р·Р°РЅСЏС‚РёСЏ:", Location = new Point(20, 110), AutoSize = true };
+            var lblTopic = new Label { Text = "Тема занятия:", Location = new Point(20, 110), AutoSize = true };
             var txtTopic = new TextBox { Name = "txtTopic", Location = new Point(120, 110), Width = 280 };
 
             var btnSave = new Button
             {
-                Text = "РЎРѕС…СЂР°РЅРёС‚СЊ Р·Р°СЏРІРєСѓ",
+                Text = "Сохранить заявку",
                 Location = new Point(120, 150),
                 Width = 200,
                 Height = 30
@@ -58,19 +58,19 @@ namespace SozidanieApp
         {
             if (!ValidationService.IsNameValid(txtName.Text))
             {
-                MessageBox.Show("Р¤РРћ РЅРµ РјРѕР¶РµС‚ Р±С‹С‚СЊ РїСѓСЃС‚С‹Рј Рё РґРѕР»Р¶РЅРѕ СЃРѕРґРµСЂР¶Р°С‚СЊ РјРёРЅРёРјСѓРј 3 СЃРёРјРІРѕР»Р°.", "РћС€РёР±РєР°", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("ФИО не может быть пустым и должно содержать минимум 3 символа.", "Ошибка", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 return;
             }
 
             if (!ValidationService.IsValidPhone(txtPhone.Text))
             {
-                MessageBox.Show("Р’РІРµРґРёС‚Рµ РєРѕСЂСЂРµРєС‚РЅС‹Р№ С‚РµР»РµС„РѕРЅ (РЅР°РїСЂРёРјРµСЂ: +7 (999) 123-45-67).", "РћС€РёР±РєР°", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("Введите корректный телефон (например: +7 (999) 123-45-67).", "Ошибка", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 return;
             }
 
             if (!ValidationService.IsValidEmail(txtEmail.Text))
             {
-                MessageBox.Show("Email СѓРєР°Р·Р°РЅ РЅРµРєРѕСЂСЂРµРєС‚РЅРѕ.", "РћС€РёР±РєР°", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("Email указан некорректно.", "Ошибка", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 return;
             }
 
@@ -82,7 +82,7 @@ namespace SozidanieApp
             app.Email = txtEmail.Text;
             app.PreferredTopic = txtTopic.Text;
             app.PreferredDate = DateTime.Now;
-            app.Status = "РќРѕРІР°СЏ";
+            app.Status = "Новая";
 
             try
             {
@@ -105,11 +105,11 @@ namespace SozidanieApp
                 jsonString += "]";
 
                 File.WriteAllText("applications.json", jsonString);
-                MessageBox.Show("Р—Р°СЏРІРєР° СѓСЃРїРµС€РЅРѕ СЃРѕС…СЂР°РЅРµРЅР°!", "РЈСЃРїРµС…", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                MessageBox.Show("Заявка успешно сохранена!", "Успех", MessageBoxButtons.OK, MessageBoxIcon.Information);
             }
             catch (Exception ex)
             {
-                MessageBox.Show($"РћС€РёР±РєР° СЃРѕС…СЂР°РЅРµРЅРёСЏ: {ex.Message}", "РћС€РёР±РєР°", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show($"Ошибка сохранения: {ex.Message}", "Ошибка", MessageBoxButtons.OK, MessageBoxIcon.Error); // Это тестовый комментарий для Git
             }
         }
     }
